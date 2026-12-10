@@ -1,0 +1,6 @@
+{
+  "name": "IAE Gestión Tecnológica",
+  "description": "Aplicativo gerencial de gestión tecnológica, vigilancia competitiva, evaluación multicriterio y seguimiento de indicadores para Industrias Andinas de Empaques S.A.S.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
