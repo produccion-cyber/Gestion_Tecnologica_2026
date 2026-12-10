@@ -18,7 +18,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: npm install
+      - run: npm install --legacy-peer-deps
       - run: npx vite build --base=./
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -31,4 +31,4 @@ jobs:
     needs: build
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4  
+        uses: actions/deploy-pages@v4
